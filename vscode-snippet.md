@@ -1,6 +1,7 @@
 ### vscode snippet - frontend
 
 ```
+// javascript, javascriptreact
 "marker": {
 	"prefix": "mark",
 	"body": [
